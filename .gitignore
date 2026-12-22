@@ -1,0 +1,4 @@
+# 写在这个文件里的名字，Git 会跳过，不拍进照片
+__pycache__/
+chroma_data/
+.env
